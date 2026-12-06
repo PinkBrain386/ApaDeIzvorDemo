@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Apa de Izvor - Sonde arteziene</title>
 <meta name="description" content="Proiectarea, forarea și amenajarea sondelor arteziene. Apa de Izvor – apă curată direct din adâncuri.">
+<link rel="canonical" href="https://apadeizvor-md.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='20'%3E%F0%9F%92%A7%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="Apa de Izvor - Sonde arteziene">
+<meta property="og:description" content="Foraj, amenajare și construcția sondelor arteziene. Programează-te acum!">
+<meta property="og:url" content="https://apadeizvor-md.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Apa de Izvor - Sonde arteziene">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <style>
@@ -33,6 +42,9 @@ h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
 .vc-play{width:4rem;height:4rem;border-radius:50%;background:linear-gradient(135deg,#e6c883,#b8914a);display:grid;place-items:center}
 .vc-tag{position:absolute;top:.75rem;left:.75rem;font-size:.7rem;padding:.25rem .6rem;border-radius:999px;border:1px solid var(--gold);color:var(--gold)}
 .vc-t{padding:1rem;min-height:5rem;font-weight:500;font-size:.9rem;display:flex;align-items:center;justify-content:center;text-align:center;border-top:1px solid var(--line)}
+nav a{display:inline-block;padding:.75rem 0}
+#rs button{padding:8px}
+header .btn{min-height:2.75rem}
 .gal{border-radius:1rem;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
 </style>
 </head>
@@ -50,11 +62,14 @@ h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
    <a href="#programare" class="hover:text-white">Programare</a>
    <a href="#contact" class="hover:text-white">Contact</a>
   </nav>
-  <a href="tel:+37368658377" class="btn !py-2 !px-4 text-sm">068 658 377</a>
+  <div class="flex items-center gap-2"><a href="tel:+37368658377" class="btn !py-2 !px-4 text-sm">068 658 377</a><button id="mb" type="button" aria-label="Deschide meniul" aria-expanded="false" class="md:hidden w-11 h-11 grid place-items-center"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+  <div id="mm" class="hidden absolute top-full inset-x-0 px-5 py-3 md:hidden" style="background:rgba(7,13,20,.97);border-bottom:1px solid var(--line)">
+   <a href="#servicii" class="block py-3">Prețuri</a><a href="#galerie" class="block py-3">Galerie</a><a href="#recenzii" class="block py-3">Recenzii</a><a href="#programare" class="block py-3">Programare</a><a href="#contact" class="block py-3">Contact</a>
+  </div>
  </div>
 </header>
 
-<section id="acasa" class="hero min-h-screen flex items-center pt-24 pb-16">
+<main><section id="acasa" class="hero min-h-screen flex items-center pt-24 pb-16">
  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
   <div>
    <p class="uppercase tracking-[.3em] text-xs mb-5 gold">Fântâni arteziene</p>
@@ -134,14 +149,14 @@ h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
   <div class="mt-14 grid md:grid-cols-3 gap-6" id="rev"></div>
   <div class="card mt-14 max-w-2xl mx-auto p-6 sm:p-10" style="transform:none">
    <h3 class="text-2xl text-center">Lasă o recenzie</h3>
-   <p class="text-center text-sm mt-2" style="color:var(--mu)">Părerea ta contează pentru noi.</p>
+   <p class="text-center text-sm mt-2" style="color:var(--mu)">Părerea ta contează pentru noi. Recenzia rămâne salvată pe dispozitivul tău; pe site se afișează pentru toți vizitatorii după ce este verificată de echipă.</p>
    <div class="mt-6 grid sm:grid-cols-2 gap-4">
     <input id="rn" class="field" placeholder="Numele tău" maxlength="40">
     <input id="rl" class="field" placeholder="Localitatea (opțional)" maxlength="40">
     <div class="sm:col-span-2 flex items-center gap-3"><span class="text-sm" style="color:var(--mu)">Nota ta:</span><div id="rs" class="flex gap-1"></div></div>
     <textarea id="rt" class="field sm:col-span-2" rows="4" maxlength="400" placeholder="Scrie experiența ta..."></textarea>
     <p id="rerr" class="sm:col-span-2 text-sm" style="color:#ff8a8a;display:none">Completează numele și mesajul.</p>
-    <p id="rok" class="sm:col-span-2 text-sm gold" style="display:none">Mulțumim pentru recenzie!</p>
+    <p id="rok" class="sm:col-span-2 text-sm gold" style="display:none">Mulțumim! Recenzia ta a fost salvată pe acest dispozitiv.</p>
     <button type="button" id="rgo" class="btn sm:col-span-2 justify-center">Publică recenzia</button>
    </div>
   </div>
@@ -166,7 +181,7 @@ h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
  </div>
 </section>
 
-<footer id="contact" class="pt-20 pb-10" style="border-top:1px solid var(--line)">
+</main><footer id="contact" class="pt-20 pb-10" style="border-top:1px solid var(--line)">
  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-3 gap-10">
   <div>
    <div class="serif text-2xl">Apa de <span class="gold">Izvor</span></div>
@@ -260,6 +275,19 @@ document.getElementById('rgo').addEventListener('click',()=>{
  ['rn','rl','rt'].forEach(id=>document.getElementById(id).value='');
  ok.style.display='block';
 });
+document.querySelectorAll('.field').forEach(f=>{if(!f.getAttribute('aria-label'))f.setAttribute('aria-label',f.placeholder||({s:'Serviciu',d:'Data dorită'})[f.id]||'Câmp')});
+document.getElementById('d').min=new Date().toISOString().slice(0,10);
+const mb=document.getElementById('mb'),mm=document.getElementById('mm');
+mb.addEventListener('click',()=>{const h=mm.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!h))});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.add('hidden');mb.setAttribute('aria-expanded','false')}));
+const revEl=document.getElementById('rev'),KEY='adi_reviews';
+function mk(n,l,t,r){const c=document.createElement('div');c.className='card p-7';c.innerHTML='<div class="flex gap-1"></div><p class="mt-5 text-sm leading-relaxed"></p><div class="mt-6 pt-5" style="border-top:1px solid var(--line)"><div class="serif text-lg"></div><div class="text-xs" style="color:var(--mu)"></div></div>';c.children[0].innerHTML=star.repeat(r);c.children[1].textContent='„'+t+'”';c.children[2].children[0].textContent=n;c.children[2].children[1].textContent=l||'Client';return c}
+let saved=[];try{saved=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){saved=[]}
+saved.forEach(x=>revEl.prepend(mk(x.n,x.l,x.t,x.r)));
+let before=0;
+const rg=document.getElementById('rgo');
+rg.addEventListener('click',()=>{before=revEl.children.length},true);
+rg.addEventListener('click',()=>{if(revEl.children.length>before){const c=revEl.firstElementChild;saved.push({n:c.children[2].children[0].textContent,l:c.children[2].children[1].textContent,t:c.children[1].textContent.slice(1,-1),r:c.children[0].children.length});try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}});
 </script>
 </body>
 </html>
