@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ro" style="scroll-behavior:smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apa de Izvor - Sonde arteziene</title>
+<meta name="description" content="Proiectarea, forarea și amenajarea sondelor arteziene. Apa de Izvor – apă curată direct din adâncuri.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#070d14;--card:#0e1824;--line:#1d2b3b;--tx:#e8eef5;--mu:#8fa3b8;--gold:#d4b06a;--aqua:#4fc3d9;color-scheme:dark}
+html{scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font-family:'Inter',system-ui,sans-serif;margin:0}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
+.gold{color:var(--gold)}
+.card{background:linear-gradient(160deg,var(--card),#0a121c);border:1px solid var(--line);border-radius:1rem;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,#e6c883,#b8914a);color:#1a1205;font-weight:600;padding:.9rem 1.6rem;border-radius:999px;transition:.3s;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.btn2{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--gold);color:var(--gold);padding:.9rem 1.6rem;border-radius:999px}
+.field{width:100%;background:#0a131d;border:1px solid var(--line);border-radius:.75rem;padding:.85rem 1rem;color:var(--tx);outline:none}
+.field:focus{border-color:var(--gold)}
+.hero{background:radial-gradient(ellipse at 70% 20%,rgba(79,195,217,.18),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(212,176,106,.12),transparent 50%),var(--bg)}
+.ic{width:1.75rem;height:1.75rem;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn,.btn2{justify-content:center;min-height:3.25rem;font-size:.95rem;line-height:1;border:1px solid transparent;text-align:center}
+.btn2{border-color:var(--gold)}
+.herobtns .btn,.herobtns .btn2{flex:1 1 14rem;max-width:17rem}
+.galbtns .btn2{flex:1 1 16rem;max-width:20rem}
+.footbtns a{min-height:2.75rem;padding:.5rem .25rem!important;font-size:.85rem!important}
+.vc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:var(--card);transition:.3s}
+.vc:hover{transform:translateY(-4px);border-color:var(--gold)}
+.vc-top{position:relative;aspect-ratio:4/5;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(79,195,217,.35),transparent 60%),linear-gradient(160deg,#12324a,#070d14)}
+.vc-play{width:4rem;height:4rem;border-radius:50%;background:linear-gradient(135deg,#e6c883,#b8914a);display:grid;place-items:center}
+.vc-tag{position:absolute;top:.75rem;left:.75rem;font-size:.7rem;padding:.25rem .6rem;border-radius:999px;border:1px solid var(--gold);color:var(--gold)}
+.vc-t{padding:1rem;min-height:5rem;font-weight:500;font-size:.9rem;display:flex;align-items:center;justify-content:center;text-align:center;border-top:1px solid var(--line)}
+.gal{border-radius:1rem;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
+</style>
+</head>
+<body>
+
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur" style="background:rgba(7,13,20,.8);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)">
+ <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+  <a href="#acasa" class="serif text-xl font-semibold flex items-center gap-2">
+   <svg class="ic" viewBox="0 0 24 24"><path d="M12 3c3 4.5 5.5 7.5 5.5 10.5a5.5 5.5 0 0 1-11 0C6.5 10.500 9 7.500 12 3z"/></svg>
+   Apa de <span class="gold">Izvor</span></a>
+  <nav class="hidden md:flex gap-8 text-sm" style="color:var(--mu)">
+   <a href="#servicii" class="hover:text-white">Prețuri</a>
+   <a href="#galerie" class="hover:text-white">Galerie</a>
+   <a href="#recenzii" class="hover:text-white">Recenzii</a>
+   <a href="#programare" class="hover:text-white">Programare</a>
+   <a href="#contact" class="hover:text-white">Contact</a>
+  </nav>
+  <a href="tel:+37368658377" class="btn !py-2 !px-4 text-sm">068 658 377</a>
+ </div>
+</header>
+
+<section id="acasa" class="hero min-h-screen flex items-center pt-24 pb-16">
+ <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+  <div>
+   <p class="uppercase tracking-[.3em] text-xs mb-5 gold">Fântâni arteziene</p>
+   <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight">Apă pură, direct din <span class="gold">adâncuri</span></h1>
+   <p class="mt-6 text-lg max-w-lg" style="color:var(--mu)">Proiectăm, forăm și amenajăm sonde arteziene cu echipament modern și respect pentru fiecare detaliu. Apa de Izvor – calitate în care poți avea încredere.</p>
+   <div class="mt-9 flex flex-wrap gap-4 herobtns">
+    <a href="https://wa.me/37368658377?text=Bun%C4%83%20ziua!%20A%C8%99%20dori%20s%C4%83%20m%C4%83%20programez%20pentru%20o%20consulta%C8%9Bie." target="_blank" rel="noopener" class="btn">
+     <svg class="ic" style="stroke:#1a1205" viewBox="0 0 24 24"><path d="M3 21l1.6-4.700A8.500 8.500 0 1 1 8 19.500L3 21z"/></svg>Programează-te acum</a>
+    <a href="#servicii" class="btn2">Vezi prețurile</a>
+   </div>
+   <div class="mt-12 flex gap-8 text-sm" style="color:var(--mu)">
+    <div><div class="serif text-2xl gold">100%</div>Apă curată</div>
+    <div><div class="serif text-2xl gold">Nonstop</div>Consultanță</div>
+    <div><div class="serif text-2xl gold">Garanție</div>Pe lucrări</div>
+   </div>
+  </div>
+  <div class="relative">
+   <svg viewBox="0 0 120 150" class="w-28 sm:w-36 mx-auto" role="img" aria-label="Picătură de apă">
+<defs><linearGradient id="drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff1fb"/><stop offset="1" stop-color="#2a8aa8"/></linearGradient></defs>
+<path d="M60 10C82 44 100 68 100 94a40 40 0 0 1-80 0c0-26 18-50 40-84z" fill="url(#drop)"/>
+<path d="M42 96a20 20 0 0 0 12 20" stroke="#fff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>
+<svg style="display:none" viewBox="0 0 400 460" aria-hidden="true">
+<defs><linearGradient id="jet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff1fb"/><stop offset="1" stop-color="#2a8aa8"/></linearGradient></defs>
+<circle cx="200" cy="200" r="170" fill="#0e1824" stroke="#1d2b3b"/>
+<path d="M110 380L170 90h60l60 290z" fill="none" stroke="#d4b06a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M130 300h140M146 230h108M158 170h84M130 300l110-70M270 300L160 230M146 230l94-60M254 230l-82-60" stroke="#d4b06a" stroke-width="3" fill="none" opacity=".8"/>
+<rect x="170" y="70" width="60" height="22" rx="4" fill="#d4b06a"/>
+<path d="M200 92v250" stroke="#8fa3b8" stroke-width="5"/>
+<path d="M320 380c-4-90 10-150 40-190" stroke="url(#jet)" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M360 190c14 10 22 30 24 60M360 190c-10 12-18 34-20 66" stroke="url(#jet)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+<rect x="30" y="380" width="340" height="60" rx="12" fill="#2a1f10"/>
+<ellipse cx="320" cy="382" rx="46" ry="9" fill="#4fc3d9" opacity=".45"/>
+<circle cx="70" cy="150" r="5" fill="#4fc3d9" opacity=".5"/><circle cx="345" cy="120" r="4" fill="#d4b06a" opacity=".6"/>
+</svg>
+<svg style="display:none" viewBox="0 0 400 460" aria-hidden="true">
+    <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc3d9"/><stop offset="1" stop-color="#1b5d7a"/></linearGradient></defs>
+    <rect x="20" y="300" width="360" height="140" rx="20" fill="#0e1824" stroke="#1d2b3b"/>
+    <rect x="20" y="300" width="360" height="12" fill="#2a1f10"/>
+    <rect x="185" y="120" width="30" height="320" fill="url(#w)" opacity=".85"/>
+    <rect x="170" y="100" width="60" height="26" rx="5" fill="#d4b06a"/>
+    <path d="M200 100V60q0-24 40-24h50" fill="none" stroke="#d4b06a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M290 42c-6 60-4 90-4 110" stroke="#4fc3d9" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+    <ellipse cx="286" cy="300" rx="50" ry="10" fill="#4fc3d9" opacity=".35"/>
+    <circle cx="90" cy="360" r="5" fill="#4fc3d9" opacity=".5"/><circle cx="320" cy="390" r="7" fill="#4fc3d9" opacity=".4"/><circle cx="120" cy="410" r="4" fill="#d4b06a" opacity=".5"/>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section id="servicii" class="py-24">
+ <div class="max-w-6xl mx-auto px-5">
+  <p class="uppercase tracking-[.3em] text-xs gold text-center">Ce oferim</p>
+  <h2 class="text-3xl sm:text-4xl text-center mt-3">Prețuri</h2>
+  <p class="text-center mt-4 max-w-xl mx-auto" style="color:var(--mu)">Prețul se stabilește individual, după analiza terenului și a cerințelor tale. Sună-ne pentru o ofertă personalizată.</p>
+  <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="srv"></div>
+ </div>
+</section>
+
+<section id="galerie" class="py-20" style="background:#0a121c">
+ <div class="max-w-6xl mx-auto px-5">
+  <p class="uppercase tracking-[.3em] text-xs gold text-center">Din activitatea noastră</p>
+  <h2 class="text-3xl sm:text-4xl text-center mt-3">Galerie</h2>
+  <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4" id="gal"></div>
+  <div class="mt-10 flex flex-wrap justify-center gap-4 galbtns">
+   <a href="https://www.tiktok.com/@apa_de_izvor1?lang=en" target="_blank" rel="noopener" class="btn2">
+    <svg class="ic" viewBox="0 0 24 24"><path d="M14 3v11.500a3.500 3.500 0 1 1-3.500-3.500M14 3c.5 3 2.500 4.500 5 4.500"/></svg>Vezi mai multe video pe TikTok @apa_de_izvor1</a>
+   <a href="https://www.instagram.com/fantani_arteziene_apa_de_izvor?hvrq=NGt4aW56MjJ3dXEz" target="_blank" rel="noopener" class="btn2">Urmărește-ne pe Instagram</a>
+  </div>
+ </div>
+</section>
+
+<section id="recenzii" class="py-24">
+ <div class="max-w-6xl mx-auto px-5">
+  <p class="uppercase tracking-[.3em] text-xs gold text-center">Păreri sincere</p>
+  <h2 class="text-3xl sm:text-4xl text-center mt-3">Recenzii Clienți</h2>
+  <div class="mt-14 grid md:grid-cols-3 gap-6" id="rev"></div>
+  <div class="card mt-14 max-w-2xl mx-auto p-6 sm:p-10" style="transform:none">
+   <h3 class="text-2xl text-center">Lasă o recenzie</h3>
+   <p class="text-center text-sm mt-2" style="color:var(--mu)">Părerea ta contează pentru noi.</p>
+   <div class="mt-6 grid sm:grid-cols-2 gap-4">
+    <input id="rn" class="field" placeholder="Numele tău" maxlength="40">
+    <input id="rl" class="field" placeholder="Localitatea (opțional)" maxlength="40">
+    <div class="sm:col-span-2 flex items-center gap-3"><span class="text-sm" style="color:var(--mu)">Nota ta:</span><div id="rs" class="flex gap-1"></div></div>
+    <textarea id="rt" class="field sm:col-span-2" rows="4" maxlength="400" placeholder="Scrie experiența ta..."></textarea>
+    <p id="rerr" class="sm:col-span-2 text-sm" style="color:#ff8a8a;display:none">Completează numele și mesajul.</p>
+    <p id="rok" class="sm:col-span-2 text-sm gold" style="display:none">Mulțumim pentru recenzie!</p>
+    <button type="button" id="rgo" class="btn sm:col-span-2 justify-center">Publică recenzia</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="programare" class="py-24" style="background:#0a121c">
+ <div class="max-w-3xl mx-auto px-5">
+  <p class="uppercase tracking-[.3em] text-xs gold text-center">Rezervă o vizită</p>
+  <h2 class="text-3xl sm:text-4xl text-center mt-3">Programează-te acum</h2>
+  <p class="text-center mt-4" style="color:var(--mu)">Completează formularul și te contactăm rapid pe WhatsApp.</p>
+  <div id="bf" class="card mt-10 p-6 sm:p-10 grid sm:grid-cols-2 gap-5" style="transform:none">
+   <input id="n" class="field" placeholder="Nume și prenume" autocomplete="name">
+   <input id="t" class="field" placeholder="Telefon" type="tel" autocomplete="tel">
+   <select id="s" class="field sm:col-span-2"></select>
+   <input id="l" class="field" placeholder="Localitatea">
+   <input id="d" class="field" type="date">
+   <textarea id="m" class="field sm:col-span-2" rows="4" placeholder="Detalii suplimentare (opțional)"></textarea>
+   <p id="err" class="sm:col-span-2 text-sm" style="color:#ff8a8a;display:none">Te rugăm să completezi numele și telefonul.</p>
+   <button type="button" id="go" class="btn sm:col-span-2 justify-center">Trimite programarea pe WhatsApp</button>
+  </div>
+ </div>
+</section>
+
+<footer id="contact" class="pt-20 pb-10" style="border-top:1px solid var(--line)">
+ <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-3 gap-10">
+  <div>
+   <div class="serif text-2xl">Apa de <span class="gold">Izvor</span></div>
+   <p class="mt-4 text-sm" style="color:var(--mu)">Fântâni arteziene de încredere: de la proiect până la apa din robinet.</p>
+   <div class="mt-5 grid grid-cols-3 gap-3 footbtns">
+    <a href="https://www.tiktok.com/@apa_de_izvor1?lang=en" target="_blank" rel="noopener" class="btn2 !py-2 !px-4 text-sm">TikTok</a>
+    <a href="https://www.instagram.com/fantani_arteziene_apa_de_izvor?hvrq=NGt4aW56MjJ3dXEz" target="_blank" rel="noopener" class="btn2 !py-2 !px-4 text-sm">Instagram</a>
+    <a href="https://wa.me/37368658377" target="_blank" rel="noopener" class="btn2 !py-2 !px-4 text-sm">WhatsApp</a>
+   </div>
+  </div>
+  <div>
+   <h3 class="text-lg gold">Contact</h3>
+   <ul class="mt-4 space-y-3 text-sm" style="color:var(--mu)">
+    <li>Telefon: <a class="text-white" href="tel:+37368658377">068 658 377</a></li>
+    <li>Adresa: Republica Moldova</li>
+    <li><a class="gold underline" href="https://www.google.com/maps/search/?api=1&query=Apa+de+Izvor+fantani+arteziene+Moldova" target="_blank" rel="noopener">Deschide în Google Maps</a></li>
+   </ul>
+  </div>
+  <div>
+   <h3 class="text-lg gold">Program de lucru</h3>
+   <ul class="mt-4 space-y-2 text-sm" style="color:var(--mu)">
+    <li class="flex justify-between"><span>Luni – Vineri</span><span class="text-white">08:00 – 18:00</span></li>
+    <li class="flex justify-between"><span>Sâmbătă</span><span class="text-white">09:00 – 15:00</span></li>
+    <li class="flex justify-between"><span>Duminică</span><span class="text-white">Închis</span></li>
+   </ul>
+  </div>
+ </div>
+ <p class="text-center text-xs mt-14" style="color:var(--mu)">© 2026 Apa de Izvor. Toate drepturile rezervate.</p>
+</footer>
+
+<a href="https://wa.me/37368658377" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed right-5 z-40 w-14 h-14 rounded-full grid place-items-center shadow-xl" style="background:#25d366;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px))">
+ <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.700A8.500 8.500 0 1 1 8 19.500L3 21z"/><path d="M9 9.500c.5 2.500 2.500 4.500 5 5l1.200-1.200-1.700-.8-.8.600c-.9-.4-1.600-1.100-2-2l.6-.8-.8-1.700z"/></svg>
+</a>
+
+<script>
+const S=[
+["Servicii de foraj","Foraj profesional pentru apă, cu utilaje moderne și echipă cu experiență, la adâncimea potrivită terenului.","M12 3v14m0 0l-4-4m4 4l4-4M5 21h14"],
+["Forarea sondelor arteziene","Forăm sonde arteziene pentru apă curată și debit constant, cu materiale certificate.","M12 3c3 4.500 5.500 7.500 5.500 10.500a5.500 5.500 0 0 1-11 0C6.500 10.500 9 7.500 12 3z"],
+["Amenajarea sondelor arteziene","Cămin, tubulatură, capac și racorduri executate curat, durabil și estetic.","M3 21h18M5 21V11h14v10M9 11V6h6v5"],
+["Construcția sondelor arteziene","Construim sonda completă, de la proiect până la apa din robinet, cu garanție pe lucrare.","M5 4h14M8 4v16m8-16v16M5 20h14"]
+];
+const S_OLD=[
+["Proiectarea sondelor arteziene","Studiu hidrogeologic și proiect adaptat terenului tău, pentru debit și calitate optime.","M4 20h16M6 20V8l6-4 6 4v12M10 20v-6h4v6"],
+["Forarea sondelor arteziene","Foraj profesional la adâncimea potrivită, cu utilaje moderne și materiale certificate.","M12 3v14m0 0l-4-4m4 4l4-4M5 21h14"],
+["Amenajarea sondelor arteziene","Cămin, tubulatură, capac și racorduri executate curat, durabil și estetic.","M3 21h18M5 21V11h14v10M9 11V6h6v5"],
+["Echipamentul de pompare","Pompe submersibile și hidrofoare de top, montate și configurate corect.","M12 3c3 4.500 5.500 7.500 5.500 10.500a5.500 5.500 0 0 1-11 0C6.500 10.500 9 7.500 12 3z"],
+["Forarea sondelor geotermale","Soluții eficiente de energie verde pentru încălzirea și răcirea locuinței.","M12 3v9m0 0a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM8 6h-2m12 0h-2"],
+["Reparația sondelor arteziene","Diagnosticare, curățare și remediere pentru a readuce sonda la parametri optimi.","M14.500 6.500a4 4 0 0 0-5 5L3 18l3 3 6.500-6.500a4 4 0 0 0 5-5l-2.500 2.500-2-2z"],
+["Forarea pilonilor pentru construcții","Piloni forați precis, pentru fundații solide și sigure la orice tip de proiect.","M5 4h14M8 4v16m8-16v16M5 20h14"]
+];
+const svg=p=>`<svg class="ic" viewBox="0 0 24 24"><path d="${p}"/></svg>`;
+document.getElementById('srv').innerHTML=S.map((x,i)=>`<div class="card p-7 flex flex-col"><div class="w-12 h-12 rounded-full grid place-items-center mb-5" style="background:rgba(212,176,106,.1)">${svg(x[2])}</div><h3 class="text-xl">${x[0]}</h3><p class="mt-3 text-sm flex-1" style="color:var(--mu)">${x[1]}</p><div class="mt-6 flex items-center justify-between text-sm"><span class="gold">Preț la cerere</span><a href="#programare" data-i="${i}" class="pick underline">Solicită ofertă →</a></div></div>`).join('');
+const sel=document.getElementById('s');
+sel.innerHTML='<option value="">Alege serviciul</option>'+S.map(x=>`<option>${x[0]}</option>`).join('');
+document.querySelectorAll('.pick').forEach(a=>a.addEventListener('click',()=>{sel.selectedIndex=+a.dataset.i+1}));
+const TT='https://www.tiktok.com/@apa_de_izvor1?lang=en',IG='https://www.instagram.com/fantani_arteziene_apa_de_izvor?hvrq=NGt4aW56MjJ3dXEz';
+const G=[["Forarea sondelor","#1b5d7a",TT,"Vezi pe TikTok"],["Amenajarea sondelor","#7a5a1b",IG,"Vezi pe Instagram"],["Construcția sondelor","#1b4a7a",TT,"Vezi pe TikTok"],["Apă curată din adâncuri","#1b7a6b",IG,"Vezi pe Instagram"]];
+const V=[["De ce să alegi o echipă oficială?","https://www.tiktok.com/@apa_de_izvor1/video/7707541918036544775?lang=en"],["5 sfaturi înainte de a instala fântâna arteziană","https://www.tiktok.com/@apa_de_izvor1/video/7704264885512998162?lang=en"],["Câte echipe avem și unde lucrăm?","https://www.tiktok.com/@apa_de_izvor1/video/7695103868660681992?lang=en"],["Care sunt prețurile aproximative?","https://www.tiktok.com/@apa_de_izvor1/video/7693491222945484039?lang=en"]];
+document.getElementById('gal').innerHTML=V.map(v=>`<a href="${v[1]}" target="_blank" rel="noopener" class="vc"><div class="vc-top"><span class="vc-tag">TikTok</span><span class="vc-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1a1205"><path d="M8 5v14l11-7z"/></svg></span></div><div class="vc-t">${v[0]}</div></a>`).join('');
+const _galOld=G.map(g=>`<a href="${g[2]}" target="_blank" rel="noopener" class="gal relative block"><svg viewBox="0 0 200 250" class="w-full h-full" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${g[1].slice(1)}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${g[1]}"/><stop offset="1" stop-color="#070d14"/></linearGradient></defs><rect width="200" height="250" fill="url(#g${g[1].slice(1)})"/><circle cx="100" cy="105" r="30" fill="rgba(255,255,255,.15)"/><path d="M90 92l24 13-24 13z" fill="#fff"/><text x="100" y="205" text-anchor="middle" fill="#e8eef5" font-size="13" font-family="Inter,sans-serif">${g[0]}</text><text x="100" y="225" text-anchor="middle" fill="#d4b06a" font-size="10" font-family="Inter,sans-serif">${g[3]}</text></svg></a>`).join('');
+const R=[["Elena Popa","Orhei","Foarte mulțumită de forajul făcut. Apa a ieșit curată din prima zi, iar echipa a lăsat totul curat în urmă."],["Victor Lungu","Strășeni","Construcția sondei a fost făcută profesionist, la prețul promis. Recomand cu toată încrederea!"],["Natalia Ciobanu","Hîncești","Oameni de încredere, răspund rapid și își cunosc meseria. Suntem foarte mulțumiți de rezultat."],["Ion Cebotari","Criuleni","Lucrare impecabilă! Au forat rapid, apa este limpede și presiunea excelentă. Echipă serioasă și punctuală."],
+["Maria Rusu","Chișinău","Am apelat la ei pentru amenajarea sondei. Totul a fost curat, explicat pe înțelesul meu și făcut la termen. Recomand cu încredere!"],
+["Andrei Munteanu","Ialoveni","Profesioniști adevărați. Au forat sonda rapid, iar apa este curată și din belșug. Mulțumesc pentru seriozitate!"]];
+const star='<svg width="18" height="18" viewBox="0 0 24 24" fill="#d4b06a"><path d="M12 2l3 6.500 7 .8-5.200 4.800 1.500 7L12 17.500 5.700 21l1.500-7L2 9.300l7-.8z"/></svg>';
+document.getElementById('rev').innerHTML=R.map(r=>`<div class="card p-7"><div class="flex gap-1">${star.repeat(5)}</div><p class="mt-5 text-sm leading-relaxed">„${r[2]}”</p><div class="mt-6 pt-5" style="border-top:1px solid var(--line)"><div class="serif text-lg">${r[0]}</div><div class="text-xs" style="color:var(--mu)">${r[1]}</div></div></div>`).join('');
+document.getElementById('go').addEventListener('click',()=>{
+ const v=id=>document.getElementById(id).value.trim();
+ const e=document.getElementById('err');
+ if(!v('n')||!v('t')){e.style.display='block';return}
+ e.style.display='none';
+ const msg=`Bună ziua! Vreau să mă programez.\nNume: ${v('n')}\nTelefon: ${v('t')}\nServiciu: ${v('s')||'—'}\nLocalitate: ${v('l')||'—'}\nData dorită: ${v('d')||'—'}\nDetalii: ${v('m')||'—'}`;
+ window.open('https://wa.me/37368658377?text='+encodeURIComponent(msg),'_blank');
+});
+let rating=5;
+const rs=document.getElementById('rs');
+function paint(){rs.innerHTML='';for(let i=1;i<=5;i++){const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',i+' stele');b.innerHTML=`<svg width="28" height="28" viewBox="0 0 24 24" fill="${i<=rating?'#d4b06a':'none'}" stroke="#d4b06a" stroke-width="1.5"><path d="M12 2l3 6.500 7 .8-5.200 4.800 1.500 7L12 17.500 5.700 21l1.500-7L2 9.300l7-.8z"/></svg>`;b.addEventListener('click',()=>{rating=i;paint()});rs.appendChild(b)}}
+paint();
+document.getElementById('rgo').addEventListener('click',()=>{
+ const n=document.getElementById('rn').value.trim(),l=document.getElementById('rl').value.trim(),t=document.getElementById('rt').value.trim();
+ const er=document.getElementById('rerr'),ok=document.getElementById('rok');
+ ok.style.display='none';
+ if(!n||!t){er.style.display='block';return}
+ er.style.display='none';
+ const c=document.createElement('div');c.className='card p-7';
+ c.innerHTML='<div class="flex gap-1"></div><p class="mt-5 text-sm leading-relaxed"></p><div class="mt-6 pt-5" style="border-top:1px solid var(--line)"><div class="serif text-lg"></div><div class="text-xs" style="color:var(--mu)"></div></div>';
+ c.children[0].innerHTML=star.repeat(rating);
+ c.children[1].textContent='„'+t+'”';
+ c.children[2].children[0].textContent=n;
+ c.children[2].children[1].textContent=l||'Client';
+ document.getElementById('rev').prepend(c);
+ ['rn','rl','rt'].forEach(id=>document.getElementById(id).value='');
+ ok.style.display='block';
+});
+</script>
+</body>
+</html>
